@@ -35,11 +35,15 @@ htoprc.dev is a monorepo with three main packages:
 
 ### `packages/htoprc-parser`
 
-Parses htoprc files into typed objects. Key exports:
+Parses htoprc files into typed objects. **Available on npm as [`@htoprc/parser`](https://www.npmjs.com/package/@htoprc/parser)**.
+
+Key exports:
 
 - `parseHtoprc(content: string): ParseResult` - Parse htoprc content
 - `serializeHtoprc(config: HtopConfig): string` - Serialize back to file
-- `calculateScore(config: HtopConfig): number` - Calculate customization score
+- `DEFAULT_CONFIG` - Default configuration values
+
+See the [npm Package](npm-Package) wiki page for full documentation.
 
 ### `apps/api`
 
